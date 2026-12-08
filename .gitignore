@@ -1,0 +1,7 @@
+
+venv/
+__pycache__/
+*.pyc
+smartspend.db
+.env
+.streamlit/secrets.toml
